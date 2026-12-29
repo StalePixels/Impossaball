@@ -1,0 +1,47 @@
+{
+ "regions": [
+  {
+   "name": "game",
+   "page": 48,
+   "first": "0x5B00",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 9366,
+     "length": 36608
+    }
+   ]
+  },
+  {
+   "name": "panel",
+   "page": 53,
+   "first": "0x6400",
+   "pieces": [
+    {
+     "file": 1,
+     "offset": 7062,
+     "length": 2304
+    }
+   ]
+  }
+ ],
+ "groups": [
+  {
+   "name": "game",
+   "region": "game",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  },
+  {
+   "name": "panel",
+   "region": "panel",
+   "page": 70,
+   "pages": 0,
+   "pictures": []
+  }
+ ],
+ "sets": [],
+ "pictures": [],
+ "data": []
+}

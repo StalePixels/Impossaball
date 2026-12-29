@@ -1,0 +1,5 @@
+play.c
+view.c
+clips.c
+../rules/rules.c
+../rules/scene.c
