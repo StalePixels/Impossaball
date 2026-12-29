@@ -6,7 +6,17 @@ Its start-up is that of [SPO/OGE](https://github.com/StalePixels/SPOOGE).
 
 <img src="docs/screenshots/spikes.png" width="256" height="192" alt="A white ball over a floor of black and cyan squares, between spikes on stalks and a blue cylinder, before a gold wall"> <img src="docs/screenshots/cylinders.png" width="256" height="192" alt="The ball flies towards rows of spikes and cylinders, with a floor of red and yellow squares"> <img src="docs/screenshots/flames.png" width="256" height="192" alt="Flames over two towers of spikes in a dark blue corridor">
 
-You need the original game as `IMPOSBAL.TAP`, the 48K tape. The program reads its levels, pictures, texts and tune from that file, and has none of them itself.
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Impossaball Enhancer](https://spun.nextbestnetwork.com/catalogue/m7fk4b). On a Next with SPUN:
+
+```
+.spun get m7fk4b
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/m7fk4b/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/impossaball](https://www.stalepixels.com/dev/spooge/impossaball/).
+
+The game needs the original as `IMPOSBAL.TAP`, the 48K tape. The program reads its levels, pictures, texts and tune from that file, and has none of them itself.
 
 ## Play
 
